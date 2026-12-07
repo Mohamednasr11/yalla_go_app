@@ -139,8 +139,8 @@ You can test both Customer and Admin features directly:
 
 Developed by **Mohamed Nasr** — Passionate Mobile Application Engineer focused on crafting clean, high-performance Flutter applications.
 
-* **GitHub**: [https://github.com/medonasr](https://github.com/Mohamednasr11)
-* **LinkedIn**: [https://linkedin.com](www.linkedin.com/in/mohamed-nasr-eldeen-3057b8240)
+* **GitHub**: [Mohamednasr11](https://github.com/Mohamednasr11)
+* **LinkedIn**: [Mohamed Nasr Eldeen](www.linkedin.com/in/mohamed-nasr-eldeen-3057b8240)
 
 ---
 
