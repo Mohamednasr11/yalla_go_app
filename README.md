@@ -137,7 +137,7 @@ You can test both Customer and Admin features directly:
 
 ## 🤝 Contact & Developer Profile
 
-Developed by **Mohamed Nasr** — Passionate Mobile Application Engineer focused on crafting clean, high-performance Flutter applications.
+Developed by **Mohamed Nasr Eldeen** — Passionate Mobile Application Engineer focused on crafting clean, high-performance Flutter applications.
 
 * **GitHub**: [Mohamednasr11](https://github.com/Mohamednasr11)
 * **LinkedIn**: [Mohamed Nasr Eldeen](www.linkedin.com/in/mohamed-nasr-eldeen-3057b8240)
