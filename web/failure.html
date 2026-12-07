@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<title>Authentication failed</title>
+<p>Authentication failed or was cancelled. Please close this window and try again.</p>
+<script>
+  function postAuthenticationMessage() {
+    const message = {
+      'flutter-web-auth-2': 'failure'
+    };
+
+    if (window.opener) {
+      window.opener.postMessage(message, window.location.origin);
+      window.close();
+    } else if (window.parent && window.parent !== window) {
+      window.parent.postMessage(message, window.location.origin);
+    } else {
+      localStorage.setItem('flutter-web-auth-2', 'failure');
+      window.close();
+    }
+  }
+
+  postAuthenticationMessage();
+</script>

@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "932378782781",
+    "firebase_url": "https://yalla-go-medo-default-rtdb.firebaseio.com",
+    "project_id": "yalla-go-medo",
+    "storage_bucket": "yalla-go-medo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:932378782781:android:58ec03cb82722ddf48ce54",
+        "android_client_info": {
+          "package_name": "com.example.yalla_go_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "932378782781-m14kpqkah8c13efmbbd5sctg1t7euo13.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.yalla_go_app",
+            "certificate_hash": "a7c16652b9a96f54cfd5851f005cded95939f662"
+          }
+        },
+        {
+          "client_id": "932378782781-1sk8jj7g57dvpam7mo6f9mqga9mfkvi4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAizDXT-ClHEmFYIJJgMqG9Ajy7nqTyM7c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "932378782781-1sk8jj7g57dvpam7mo6f9mqga9mfkvi4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
